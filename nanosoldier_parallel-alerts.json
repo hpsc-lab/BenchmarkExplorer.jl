@@ -2,16 +2,16 @@
   "alerts": [
     {
       "benchmark": "parallel/remotecall/(identity/512)",
-      "commit": "b4c79e7",
+      "commit": "b421eca",
       "group": "nanosoldier_parallel",
       "latest_mean_ms": 0.065,
-      "ratio": 1.0807941714212324,
-      "timestamp": "2026-12-18T02:47:07.216",
+      "ratio": 1.0774540180244045,
+      "timestamp": "2026-12-21T02:49:18.167",
       "trend": "faster"
     }
   ],
   "count": 1,
-  "generated": "2026-12-18T02:49:16.588",
+  "generated": "2026-12-21T02:51:15.577",
   "group": "nanosoldier_parallel",
   "threshold": 1.05
 }
